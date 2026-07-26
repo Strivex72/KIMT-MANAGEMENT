@@ -1,0 +1,19 @@
+body {
+    min-height: 100vh;
+    background-color: #f4f6f9;
+}
+
+.card {
+    box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.05);
+    border-radius: 10px;
+}
+
+.table th {
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.badge {
+    font-weight: 600;
+}
